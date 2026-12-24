@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>For Paula Jennine R. Mendoza ♡</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>" />
+  <meta property="og:title" content="For Paula Jennine R. Mendoza ♡" />
+  <meta property="og:description" content="A little digital scrapbook and heartfelt note made just for you." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/photobooth.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Background Particles -->
+  <div id="floating-particles" aria-hidden="true"></div>
+
+  <!-- Drifting Mini Photos (Homepage Background Layer) -->
+  <div id="flying-mini-photos" class="flying-mini-photos" aria-hidden="true"></div>
+
+  <!-- Petal Burst Container -->
+  <div id="petal-burst" class="petal-burst" aria-hidden="true"></div>
+
+  <!-- Background Music: Air Supply - Making Love Out of Nothing At All -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/music/making-love-out-of-nothing-at-all.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- ========================================
+       1. PASSWORD-PROTECTED ENTRANCE SCREEN
+       ======================================== -->
+  <section id="lock-screen" class="lock-screen active">
+    <div class="lock-aurora" aria-hidden="true">
+      <span class="aurora-blob blob-pink"></span>
+      <span class="aurora-blob blob-cyan"></span>
+      <span class="aurora-blob blob-gold"></span>
+    </div>
+
+    <div class="lock-card glass-paper lock-card-aesthetic">
+      <span class="lock-charm charm-tl" aria-hidden="true">❄️</span>
+      <span class="lock-charm charm-tr" aria-hidden="true">🩵</span>
+      <span class="lock-charm charm-bl" aria-hidden="true">✨</span>
+      <span class="lock-charm charm-br" aria-hidden="true">🌻</span>
+
+      <div class="lock-scene" id="lock-scene" title="Tap the sunflower for a Lucky Charm!">
+        <div class="sunflower-hero">
+          <svg class="lock-sunflower-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="sunCenterGrad" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#8b5a2b" />
+                <stop offset="70%" stop-color="#5c3a21" />
+                <stop offset="100%" stop-color="#3a2212" />
+              </radialGradient>
+            </defs>
+            <g class="sunflower-petals-outer">
+              <ellipse cx="90" cy="22" rx="12" ry="22" fill="#f6b2c6" />
+              <ellipse cx="90" cy="158" rx="12" ry="22" fill="#f6b2c6" />
+              <ellipse cx="22" cy="90" rx="22" ry="12" fill="#f6b2c6" />
+              <ellipse cx="158" cy="90" rx="22" ry="12" fill="#f6b2c6" />
+              <ellipse cx="42" cy="42" rx="12" ry="21" transform="rotate(-45 42 42)" fill="#f8c5d5" />
+              <ellipse cx="138" cy="138" rx="12" ry="21" transform="rotate(-45 138 138)" fill="#f8c5d5" />
+              <ellipse cx="138" cy="42" rx="12" ry="21" transform="rotate(45 138 42)" fill="#f8c5d5" />
+              <ellipse cx="42" cy="138" rx="12" ry="21" transform="rotate(45 42 138)" fill="#f8c5d5" />
+            </g>
+            <g class="sunflower-petals-inner">
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#ffd447" transform="rotate(0 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#f7b731" transform="rotate(30 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#ffe17d" transform="rotate(60 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#f7b731" transform="rotate(90 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#ffe17d" transform="rotate(120 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#f7b731" transform="rotate(150 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#ffe17d" transform="rotate(180 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#f7b731" transform="rotate(210 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#ffe17d" transform="rotate(240 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#f7b731" transform="rotate(270 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#ffe17d" transform="rotate(300 90 90)" />
+              <ellipse cx="90" cy="34" rx="10" ry="20" fill="#f7b731" transform="rotate(330 90 90)" />
+            </g>
+            <circle cx="90" cy="90" r="32" fill="url(#sunCenterGrad)" stroke="#ffe58f" stroke-width="3" />
+            <circle cx="90" cy="90" r="24" fill="none" stroke="#c88d4b" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.7" />
+            <circle cx="80" cy="81" r="3.2" fill="#ffe9a6" opacity="0.65" />
+            <circle cx="101" cy="85" r="2.6" fill="#ffe9a6" opacity="0.55" />
+            <circle cx="85" cy="102" r="2.8" fill="#ffe9a6" opacity="0.55" />
+          </svg>
+        </div>
+
+        <div class="ladybug-flight-track">
+          <div class="ladybug-actor">
+            <span class="ladybug-trail" aria-hidden="true">✨</span>
+            <svg class="ladybug-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M27 14 Q23 6 18 7" fill="none" stroke="#22191e" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M37 14 Q41 6 46 7" fill="none" stroke="#22191e" stroke-width="2.4" stroke-linecap="round" />
+              <ellipse class="wing-left" cx="17" cy="33" rx="11" ry="6" transform="rotate(-24 17 33)" fill="rgba(255,255,255,0.82)" stroke="#f6b2c6" stroke-width="1.2" />
+              <ellipse class="wing-right" cx="47" cy="33" rx="11" ry="6" transform="rotate(24 47 33)" fill="rgba(255,255,255,0.82)" stroke="#f6b2c6" stroke-width="1.2" />
+              <circle cx="32" cy="35" r="18" fill="#e11d48" stroke="#22191e" stroke-width="2" />
+              <line x1="32" y1="18" x2="32" y2="53" stroke="#22191e" stroke-width="2.2" />
+              <circle cx="24" cy="29" r="3.4" fill="#22191e" />
+              <circle cx="40" cy="29" r="3.4" fill="#22191e" />
+              <circle cx="22" cy="40" r="3.6" fill="#22191e" />
+              <circle cx="42" cy="40" r="3.6" fill="#22191e" />
+              <circle cx="32" cy="46" r="2.8" fill="#22191e" />
+              <path d="M21 22 Q32 11 43 22 Q32 27 21 22 Z" fill="#22191e" />
+              <circle cx="27" cy="19" r="1.7" fill="#ffffff" />
+              <circle cx="37" cy="19" r="1.7" fill="#ffffff" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <p id="lucky-charm-quote" class="lucky-charm-quote" aria-live="polite">
+        🐞 Tap the sunflower for a Lucky Charm
+      </p>
+
+      <div class="sticker-badge">🎄 For Sunshine 🩵 ❄️</div>
+      <h1 class="handwritten-title lock-title-reveal">Hi, Jennine! ♡</h1>
+      <p class="lock-subtitle">There's something special I made just for you this Christmas.</p>
+      <p class="lock-question">Before we begin, there's one little question...</p>
+
+      <div id="lock-hint-box" class="hint-box">
+        <span>Clue: (MMDDYYYY)</span>
+      </div>
+
+      <div id="unlock-countdown" class="unlock-countdown" aria-live="polite">
+        🎄 Checking Christmas unlock timer...
+      </div>
+
+      <div class="pin-dots" id="pin-dots" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <form id="password-form" class="password-form" autocomplete="off">
+        <input
+          type="password"
+          id="password-input"
+          inputmode="numeric"
+          maxlength="8"
+          placeholder="••••••••"
+          aria-label="Password"
+          required
+        />
+        <button type="submit" class="btn-primary btn-unlock-glow">
+          Unlock ♡
+        </button>
+      </form>
+
+      <p id="password-feedback" class="feedback-msg" role="alert"></p>
+    </div>
+  </section>
+
+  <!-- ========================================
+       2. MAIN WEBSITE CONTAINER
+       ======================================== -->
+  <div id="main-app" class="main-app hidden">
+
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+      <div id="reading-progress-bar" class="reading-progress-bar" aria-hidden="true"></div>
+      <button id="nav-home-btn" class="nav-pill" title="Back to Home">
+        🏠 Home
+      </button>
+
+      <div class="nav-center-group">
+        <span class="nav-brand handwritten-small">For Jikkie ♡</span>
+        <div class="nav-meta-row">
+          <span id="page-progress-pill" class="page-progress-pill">Home • 6 Views</span>
+          <button type="button" id="sfx-toggle-btn" class="sfx-pill-btn" title="Toggle click chimes">🔔 SFX</button>
+          <button type="button" id="fx-toggle-btn" class="sfx-pill-btn" title="Cycle background particles">❄️ FX</button>
+        </div>
+      </div>
+
+      <div class="nav-step-controls">
+        <button id="nav-prev-btn" class="nav-pill" title="Previous Section">← Back</button>
+        <button id="nav-next-btn" class="nav-pill" title="Next Section">Next →</button>
+      </div>
+    </header>
+
+    <!-- ========================================
+         VIEW 0: MAIN HOMEPAGE
+         ======================================== -->
+    <main id="view-home" class="page-view active-view">
+      <div class="hero-header">
+        <span class="mini-tag">🎄 Christmas Digital Scrapbook</span>
+        <h1 class="handwritten-title">To my favorite person, Jennine ♡</h1>
+        <p class="hero-message">
+          Some feelings are difficult to explain through words, so I made this little website to show you a piece of what I've been keeping in my heart.
+        </p>
+        <p class="hero-subtitle">
+          A little collection of moments, reasons, and feelings that all lead to you.
+        </p>
+
+        <div id="days-counter-pill" class="days-counter-pill">
+          🩵 Counting days since September 14, 2026...
+        </div>
+      </div>
+
+      <!-- Scrapbook Cards Grid -->
+      <div class="cards-grid">
+        <button class="scrapbook-card card-pink" data-target="view-story" data-chapter-view="view-story">
+          <div class="card-tape"></div>
+          <span class="polaroid-sticker sticker-pink"> 🤍 </span>
+          <span class="read-check hidden" data-read-badge="view-story">✓ Read</span>
+          <div class="card-illustration">🌸</div>
+          <span class="card-number">Chapter 01</span>
+          <h2>Where It All Started ♡</h2>
+          <p>From Grade 11 to confessing, giving you flowers, letter, snacks and photoboothing.</p>
+          <span class="card-cta">Open chapter →</span>
+        </button>
+
+        <button class="scrapbook-card card-yellow" data-target="view-reasons" data-chapter-view="view-reasons">
+          <div class="card-tape"></div>
+          <span class="polaroid-sticker sticker-cyan"> 🩵 </span>
+          <span class="read-check hidden" data-read-badge="view-reasons">✓ Read</span>
+          <div class="card-illustration">🌷</div>
+          <span class="card-number">Chapter 02</span>
+          <h2>Little Things I Adore 🌷</h2>
+          <p>All the small details about you that brighten my days.</p>
+          <span class="card-cta">Read reasons →</span>
+        </button>
+
+        <button class="scrapbook-card card-cyan" data-target="view-memories" data-chapter-view="view-memories">
+          <div class="card-tape"></div>
+          <span class="polaroid-sticker sticker-cyan">Snaps 📸</span>
+          <span class="read-check hidden" data-read-badge="view-memories">✓ Read</span>
+          <div class="card-illustration">📸</div>
+          <span class="card-number">Chapter 03</span>
+          <h2>Our Memories 🩵</h2>
+          <p>Photobooth moments, fuzzy-wire flower timelapse & milestones.</p>
+          <span class="card-cta">View gallery →</span>
+        </button>
+
+        <button class="scrapbook-card card-lavender" data-target="view-flipbook" data-chapter-view="view-flipbook">
+          <div class="card-tape"></div>
+          <span class="polaroid-sticker sticker-pink">Special Pages 🌻</span>
+          <span class="read-check hidden" data-read-badge="view-flipbook">✓ Read</span>
+          <div class="card-illustration">🌻</div>
+          <span class="card-number">Photo Book</span>
+          <h2>Pure Photo Scrapbook ✨</h2>
+          <p>Sunflower cover and 13 special scrapbook spreads.</p>
+          <span class="card-cta">Flip pages →</span>
+        </button>
+
+        <button class="scrapbook-card card-cream" data-target="view-letter" data-chapter-view="view-letter">
+          <div class="card-tape"></div>
+          <span class="polaroid-sticker sticker-pink">from my heart 💌</span>
+          <span class="read-check hidden" data-read-badge="view-letter">✓ Read</span>
+          <div class="card-illustration">💌</div>
+          <span class="card-number">Chapter 04</span>
+          <h2>A Letter for You 💌</h2>
+          <p>Everything in my heart, and one honest question.</p>
+          <span class="card-cta">Open letter →</span>
+        </button>
+
+        <button class="scrapbook-card card-ladybug" data-target="view-chapter5" data-chapter-view="view-chapter5">
+          <div class="card-tape"></div>
+          <span class="polaroid-sticker sticker-cyan"> 🤫 </span>
+          <span class="read-check hidden" data-read-badge="view-chapter5">✓ Read</span>
+          <div class="card-illustration">🔒</div>
+          <span class="card-number">Chapter 05</span>
+          <h2>Secret Chapter 🐞</h2>
+          <p>Locked with a special 6-digit password for what lies ahead.</p>
+          <span class="card-cta">Unlock chapter →</span>
+        </button>
+      </div>
+
+      <!-- Interactive "Open When..." Envelopes -->
+      <section class="open-when-section" aria-label="Open When Envelopes">
+        <h2 class="open-when-heading handwritten-small">Little Envelopes For You ✉️</h2>
+        <p class="open-when-subtext">Tap any envelope whenever you feel like opening a little note.</p>
+        <div id="envelopes-grid" class="envelopes-grid"></div>
+        <div id="envelope-reader" class="envelope-reader hidden">
+          <div class="envelope-reader-header">
+            <span id="envelope-reader-title" class="envelope-reader-title"></span>
+            <button id="envelope-close-btn" class="envelope-close-btn" aria-label="Close envelope">✕</button>
+          </div>
+          <p id="envelope-reader-body" class="envelope-reader-body"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================
+         VIEW 1: CHAPTER 01
+         ======================================== -->
+    <section id="view-story" class="page-view">
+      <div class="section-wrapper">
+        <div class="section-header">
+          <span class="chapter-pill">Chapter 01 of 05 • The Beginning</span>
+          <h2 class="handwritten-title">Where It All Started ♡</h2>
+        </div>
+
+        <div class="story-scrapbook-layout">
+          <div class="polaroid-frame tilt-left first-day-note-polaroid">
+            <div class="polaroid-tape"></div>
+            <span class="polaroid-sticker sticker-cyan"> 🩵 </span>
+            <div class="first-day-note-box">
+              <div class="first-day-emojis">🩵🌸🤍</div>
+              <p class="first-day-note-title">No photo for this first moment—just a memory kept in mind</p>
+              <p class="first-day-note-desc">1 4 3</p>
+            </div>
+            <div class="polaroid-caption">
+              <span class="date-stamp">2025 → 2026</span>
+              <p>Shoutout kay Teo, Angelica, at kay Tita sa plot twist ng buhay ko VHAHAHAHA</p>
+            </div>
+          </div>
+
+          <div class="story-paper story-paper-decorated">
+            <span class="paper-corner p-tl" aria-hidden="true">🌻</span>
+            <span class="paper-corner p-tr" aria-hidden="true">❄️</span>
+            <span class="paper-corner p-bl" aria-hidden="true">🐞</span>
+            <span class="paper-corner p-br" aria-hidden="true">🩵</span>
+
+            <div class="date-label">📅 Grade 11 (2025)</div>
+            <h3>Paano Nagsimula Ang Lahat</h3>
+
+            <blockquote class="story-quote-strip">
+              "Buti na lang umamin ako—kung sa graduation pa, wala sana tayong mga memories na 'to."
+            </blockquote>
+
+            <p>
+              It all started nung Grade 11 tayo, tapos bigla kitang napansin at nagka-crush ako sa'yo bago matapos yung Quarter 1. Sabi ko pa sa sarili ko nun na baka crush-crush lang, baka lumipas lang, kaya hindi ko muna pinagsabi sa mga tropa ko o sa mga kaklase natin.
+            </p>
+            <p>
+              Tapos nung tumagal-tagal na at nakakasama kita sa gala—tapos nanghihiram ka lagi ng powerbank o kung ano VHAHAHA—lalo kitang nagustuhan. Akala ko pa sa Grade 12 ay maghihiwalay-hiwalay na tayo at iba-iba na kaklase natin, akala ko dun na yung point na mawawala pagka-crush ko... tapos magkaklase pa rin pala tayo VAHAHAHAH.
+            </p>
+            <p>
+              Edi ayun, crush pa rin kita nun—sinabi ko na kay Teo, tapos kay Eri, tas ilang weeks na nakalipas sinabi ko na rin sa mga close friends ko. Balak ko talaga aamin ako after graduation, pero naglakas na ko ng loob kasi dami nagsasabi na umamin na daw ako at i-take ko na yung risk kesa magsisi sa huli.
+            </p>
+            <p>
+              Edi ayun, September 14, 2026, nakila Teo ako at may nagawa na 'kong long msg para sa'yo VAHAHAHAHA. Nagdadalawang-isip pa 'ko kasi kutob ko baka hindi mo na 'ko pansinin, di ka mag-reply, at baka ma-friendzone ako VAHAHHAAHA. Pero nilakasan ko na loob ko—at si Teo na nag-send VAHAAHAHA, bigla niya pinindot yung send, lokoloko talaga.
+            </p>
+            <p>
+              Edi ayun, nandon ako sa kanila ilang hours nakalipas naghihintay ng reply mo VAHAHAHAH. Ang tagal, umuwi na 'ko, kinabukasan wala pa rin, edi sabi ko na lang sa sarili ko hayaan ko na lang hehe. Tas nung nag-reply ka, takbo agad ako kila Teo kasi ayoko talaga basahin, sa kanya ko muna pinabasa, tas after niya basahin binasa ko... edi ayunnn, na-friendzone nga VHAHAHAHA. Sa'kin ayos lang, at least nasabi ko yung sasabihin ko.
+            </p>
+            <p>
+              Edi may pasok na tayo, syempre nahihiya ako—na-friendzone ba naman VAHAHAHA. Hinayaan ko na lang, sabi ko kapag pinansin mo 'ko edi papansinin din kita, parang nothing happened kung baga (pero di talaga ako namamansin kapag di ako pinapansin ng una hehe). Tas hindi ka namamansin noh, edi syempre lalo na 'kong nahiya VAHAHAHA. Sa totoo lang kaya hindi kita napapansin sa room, oo nahihiya nga 'ko pati na rin na-friendzone mo kasi 'ko e, di ko alam gagawin ko VAHAHAAH.
+            </p>
+            <p>
+              Pero buti salamat kay Teo (best friend ko), kay Angelica na mga tumulong, pati na rin kay Tita—edi onti-onti nakakausap na kita at nagiging maayos na dibaaa. Dami na nangyari VAHAHAHA. Buti na lang umamin ako ang regret ko lang ay kung umamin ako ng mas maaga or nung grade 11 pa, edi sana naabutan ng lolo ko (edi tuwang tuwa sana siya hahaha) sayang... Un lang hehe, sa susunod uli (sana meron pa sa susunod), un lang muna at jan naman nagsimula lahat, ayoko na rin sabihin lahat masyadong mahaba na hehe. ♡
+            </p>
+
+            <div class="story-signoff-tag">✨ Plot twist of 2026 • Still rooting for us 🩵</div>
+
+            <div class="mini-timeline">
+              <div class="timeline-item"><span class="dot">🩵</span><div><strong>Grade 11, 2025</strong><p>Tahimik lang na crush ka.</p></div></div>
+              <div class="timeline-item"><span class="dot">💌</span><div><strong>September 14, 2026</strong><p>Nag confessed tas friendzone ending VHAHAHA.</p></div></div>
+              <div class="timeline-item"><span class="dot">💐</span><div><strong>October 3, 2026 (17th Birthday)</strong><p>First picture together with flowers syempre.</p></div></div>
+              <div class="timeline-item"><span class="dot">🧶</span><div><strong>December 11, 2026 (Night)</strong><p>Handmade fuzzy-wire flowers at pag-sabi na liligawan kita.</p></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-page-nav">
+          <button class="btn-secondary" data-target="view-home">← Back to Home</button>
+          <button class="btn-primary" data-target="view-reasons">Next: Little Things I Adore →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         VIEW 2: CHAPTER 02
+         ======================================== -->
+    <section id="view-reasons" class="page-view">
+      <div class="section-wrapper">
+        <div class="section-header">
+          <span class="chapter-pill">Chapter 02 of 05 • What Makes You, You</span>
+          <h2 class="handwritten-title">Little Things I Adore About You 🌷</h2>
+          <p class="section-desc">
+            Since Grade 11 up to now, it wasn't just one big moment—it was all the small, genuine things about you that stayed with me.
+          </p>
+        </div>
+        <div id="reasons-container" class="reasons-grid"></div>
+        <div class="bottom-page-nav">
+          <button class="btn-secondary" data-target="view-story">← Previous</button>
+          <button class="btn-primary" data-target="view-memories">Next: Our Memories →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         VIEW 3: CHAPTER 03
+         ======================================== -->
+    <section id="view-memories" class="page-view">
+      <div class="section-wrapper">
+        <div class="section-header">
+          <span class="chapter-pill">Chapter 03 of 05 • Lucky Spot Memories 🐞</span>
+          <h2 class="handwritten-title">Little Moments, Big Memories ♡</h2>
+          <p class="section-desc">
+            From our first photobooth strip at SM San Pablo to the handmade fuzzy-wire flowers—tap any photo card to view its moments up close.
+          </p>
+        </div>
+
+        <div class="photobooth-showcase">
+          <div class="polaroid-frame featured-polaroid" onclick="openMemoryAlbum('photobooth')">
+            <div class="polaroid-tape"></div>
+            <span class="polaroid-sticker sticker-pink">first photobooth 📸</span>
+            <img
+              src="assets/images/photobooth.jpg"
+              alt="Our First Photobooth at SM San Pablo"
+              onerror="this.closest('.featured-polaroid').style.display='none'"
+            />
+            <div class="polaroid-caption">
+              <span class="date-stamp">Dec 12, 2026 • SM San Pablo • Click to enlarge 🔍</span>
+              <p>Our very first photobooth together (and my first photobooth with you) ♡</p>
+            </div>
+          </div>
+
+          <div class="video-scrapbook-card video-card-ladybug">
+            <div class="polaroid-tape"></div>
+            <span class="polaroid-sticker sticker-pink">Dugo at Pawis 🐞</span>
+            <div class="video-badge badge-ladybug">🐞 Timelapse • Fuzzy-Wire Flowers</div>
+            <video
+              id="fuzzy-flowers-video"
+              controls
+              playsinline
+              preload="metadata"
+            >
+              <source src="assets/videos/fuzzy-flowers-timelapse.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div class="polaroid-caption">
+              <span class="date-stamp">Dec 11, 2026 • Making Your Flowers</span>
+              <p>Every petal twisted by hand with care for you—paired with our night moment ♡</p>
+              <button type="button" id="btn-replay-fuzzy-video" class="btn-replay-clip btn-replay-ladybug">
+                ↻ Replay Timelapse
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="gallery-subheading handwritten-small">All Our Pictures & Milestones Together ✨</h3>
+        <div id="gallery-container" class="gallery-grid"></div>
+
+        <div class="bottom-page-nav">
+          <button class="btn-secondary" data-target="view-reasons">← Previous</button>
+          <button class="btn-primary" data-target="view-flipbook">Next: Pure Photo Scrapbook →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         VIEW 3B: PURE PHOTO SCRAPBOOK
+         ======================================== -->
+    <section id="view-flipbook" class="page-view">
+      <div class="section-wrapper flipbook-wrapper">
+        <div class="flipbook-stage">
+          <div id="scrapbook-spine" class="scrapbook-spine" aria-hidden="true"></div>
+          <div id="flipbook-pages" class="flipbook-pages">
+            <div class="flip-page flip-cover" style="z-index: 200;">
+              <div class="sunflower-cover-art" aria-hidden="true">
+                <svg class="sunflower-svg" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+                  <g fill="#f7b731">
+                    <ellipse cx="110" cy="28" rx="15" ry="26" />
+                    <ellipse cx="110" cy="192" rx="15" ry="26" />
+                    <ellipse cx="28" cy="110" rx="26" ry="15" />
+                    <ellipse cx="192" cy="110" rx="26" ry="15" />
+                    <ellipse cx="52" cy="52" rx="15" ry="25" transform="rotate(-45 52 52)" />
+                    <ellipse cx="168" cy="168" rx="15" ry="25" transform="rotate(-45 168 168)" />
+                    <ellipse cx="168" cy="52" rx="15" ry="25" transform="rotate(45 168 52)" />
+                    <ellipse cx="52" cy="168" rx="15" ry="25" transform="rotate(45 52 168)" />
+                  </g>
+                  <g fill="#ffd447">
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(22.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(67.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(112.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(157.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(202.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(247.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(292.5 110 110)" />
+                    <ellipse cx="110" cy="42" rx="12" ry="21" transform="rotate(337.5 110 110)" />
+                  </g>
+                  <circle cx="110" cy="110" r="40" fill="#5c3a21" />
+                  <circle cx="110" cy="110" r="33" fill="#472b16" stroke="#8c5832" stroke-width="2" stroke-dasharray="4 5" />
+                </svg>
+                <div class="cover-corner-petals">🌻 ❄️ 🌻</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flipbook-controls">
+          <button type="button" id="flip-prev-btn" class="flip-btn">← Flip Back</button>
+          <div id="flip-dots" class="flip-dots" aria-hidden="true"></div>
+          <button type="button" id="flip-next-btn" class="flip-btn flip-btn-primary">Flip Page →</button>
+          <button type="button" id="flip-auto-btn" class="flip-btn flip-auto-btn">▶ Auto Flip</button>
+        </div>
+
+        <div class="bottom-page-nav">
+          <button class="btn-secondary" data-target="view-memories">← Previous</button>
+          <button class="btn-primary" data-target="view-letter">Next: A Letter for You →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         VIEW 4: CHAPTER 04
+         ======================================== -->
+    <section id="view-letter" class="page-view">
+      <div class="section-wrapper">
+        <div class="section-header">
+          <span class="chapter-pill">Chapter 04 of 05 • From My Heart</span>
+          <h2 class="handwritten-title">Something I Want to Tell You 💌</h2>
+        </div>
+
+        <article class="letter-paper">
+          <div class="letter-stamp">🩵 ❄️</div>
+          <div id="letter-saved-seal" class="letter-saved-seal hidden" aria-live="polite">
+            <span class="seal-check">Saved ♡</span>
+            <span id="letter-saved-time" class="seal-time"></span>
+          </div>
+
+          <p class="letter-greeting">Dear Paula Jennine,</p>
+
+          <div class="letter-body">
+            <p>
+              My feelings for you didn't start out of nowhere—they began back in Grade 11 during the 2nd quarter. Since then, getting to know you, sharing laughs, and seeing how genuine you are has made me care for you more and more.
+            </p>
+            <p>
+              From our first picture on your 17th birthday when I gave you flowers, to all the little moments in between—classmates pushing us to take a photo, going to gatid and Segundas, playing Jenga and our first TikTok together, and the fuzzy-wire flowers I made and gave you on December 11, 2026 when I told you I'm going to court you—I know I don't have your answer yet, and I want you to know that's completely okay. What matters most is that you know I'm serious and that my actions match what I say.
+            </p>
+            <p>
+              Going to SM San Pablo with you on December 12—riding together on my motorcycle, exploring around, playing at Tom's World, and having my very first photobooth with you—made me want to ask you properly and respectfully: I'm not rushing anything, I respect your feelings and pace, and I want to get to know you even more deeply.
+            </p>
+            <p>So with all sincerity and respect in my heart...</p>
+          </div>
+
+          <div class="letter-closing">
+            <p>Always sincere,</p>
+            <p class="signature handwritten-small">Yours truly ♡</p>
+          </div>
+
+          <div id="proposal-box" class="proposal-box">
+            <h3 class="proposal-question handwritten-title">Jennine, can I court you?</h3>
+            <div class="proposal-buttons">
+              <button type="button" id="btn-yes" class="btn-yes">Yes, you can ♡</button>
+              <button type="button" id="btn-time" class="btn-time">I need more time</button>
+            </div>
+          </div>
+
+          <div id="response-screen" class="response-screen hidden" aria-live="polite">
+            <div id="response-icon" class="response-icon">🌸</div>
+            <p id="response-message" class="response-message"></p>
+            <button type="button" id="btn-reset-choice" class="btn-subtle">Read question again</button>
+          </div>
+
+          <div id="jennine-note-box" class="jennine-note-box">
+            <h4 class="note-heading handwritten-small">Want to leave a little note for me? ♡</h4>
+            <p class="note-subtext">Optional—write anything you feel like saying, a thought, or a message. Only if you want to.</p>
+            <form id="jennine-note-form" class="note-form" action="https://formspree.io/f/mjyryddb" method="POST">
+              <textarea id="jennine-note-input" name="message" rows="4" maxlength="1200" placeholder="Write your note here, Jennine..." aria-label="Write a message for me"></textarea>
+              <div class="note-actions">
+                <span id="note-char-count" class="note-counter">0 / 1200</span>
+                <button type="submit" id="btn-send-note" class="btn-primary">Send Note ♡</button>
+              </div>
+            </form>
+            <p id="note-status-msg" class="note-status hidden" role="status"></p>
+            <p class="note-gentle-signoff">No rush at all—whenever you feel like writing, I'll read every word. 🩵</p>
+          </div>
+        </article>
+
+        <div class="bottom-page-nav">
+          <button class="btn-secondary" data-target="view-flipbook">← Previous</button>
+          <button class="btn-primary" data-target="view-chapter5">Next: Secret Chapter 05 🔒 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         VIEW 5: CHAPTER 05
+         ======================================== -->
+    <section id="view-chapter5" class="page-view">
+      <div class="section-wrapper">
+        <div class="section-header">
+          <span class="chapter-pill">Chapter 05 of 05 • Secret Chapter 🎄</span>
+          <h2 class="handwritten-title">Chapter 05 🔒</h2>
+        </div>
+
+        <div id="ch5-lock-box" class="lock-card ch5-lock-card">
+          <div class="sticker-badge">🎄 Secret Chapter • Locked</div>
+          <h3 class="handwritten-small">Enter Chapter 05 Password ♡</h3>
+          <p class="lock-question">This chapter is locked until the right code is entered.</p>
+          <form id="ch5-password-form" class="password-form" autocomplete="off">
+            <input type="password" id="ch5-password-input" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit password..." aria-label="Chapter 5 Password" required />
+            <button type="submit" class="btn-primary">Unlock Chapter 05 ✨</button>
+          </form>
+          <p id="ch5-password-feedback" class="feedback-msg" role="alert"></p>
+        </div>
+
+        <div id="ch5-unlocked-content" class="ch5-unlocked-box hidden">
+          <div class="ch5-unlocked-badge">🎄 Merry Christmas & Chapter 05 Unlocked 🩵</div>
+          <h3 class="handwritten-title ch5-coming-soon">More things to come....</h3>
+          <p class="ch5-subtext">
+            Our story doesn't end on this page—more dates, more laughs, more photos, and more memories are still waiting to be written together. ♡
+          </p>
+          <div class="ch5-emojis">🎄 🌻 🩵 ❄️ 💌</div>
+
+          <div class="coupons-grid" aria-label="Keepsake Date Coupons">
+            <button type="button" class="coupon-card" data-coupon>
+              <span class="coupon-inner">
+                <span class="coupon-face coupon-front"><span class="coupon-icon">🕹️</span><strong>Tom's World Round</strong><small>Tap to flip</small></span>
+                <span class="coupon-face coupon-back"><span>Redeemable anytime for one more arcade session together ♡</span></span>
+              </span>
+            </button>
+            <button type="button" class="coupon-card" data-coupon>
+              <span class="coupon-inner">
+                <span class="coupon-face coupon-front"><span class="coupon-icon">📸</span><strong>Photobooth Strip #2</strong><small>Tap to flip</small></span>
+                <span class="coupon-face coupon-back"><span>New poses, same favorite person—my treat 🩵</span></span>
+              </span>
+            </button>
+            <button type="button" class="coupon-card" data-coupon>
+              <span class="coupon-inner">
+                <span class="coupon-face coupon-front"><span class="coupon-icon">🍕</span><strong>Snacks & Pizza Pass</strong><small>Tap to flip</small></span>
+                <span class="coupon-face coupon-back"><span>Good for pizza, snacks, and random kwentuhan ✨</span></span>
+              </span>
+            </button>
+          </div>
+
+          <div class="save-link-row">
+            <button type="button" id="copy-link-btn" class="btn-secondary">🔗 Copy Scrapbook Link</button>
+            <span id="copy-link-status" class="copy-link-status">Tip: Share or bookmark to save on Home Screen</span>
+          </div>
+        </div>
+
+        <div class="bottom-page-nav">
+          <button class="btn-secondary" data-target="view-letter">← Previous</button>
+          <button class="btn-primary" data-target="view-home">Back to Beginning 🏠</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Floating Music & Lightbox -->
+  <div id="song-meaning-card" class="song-meaning-card hidden">
+    <div class="song-meaning-header">
+      <span>🩵 Why "Making Love Out of Nothing At All"?</span>
+      <button id="close-song-meaning" class="song-meaning-close" aria-label="Close song note">✕</button>
+    </div>
+    <p>This song feels timeless and sincere—just like how quietly my feelings started in Grade 11 and how real my care for you has grown. ♡</p>
+  </div>
+
+  <div id="music-player" class="music-player hidden">
+    <div class="music-disc" id="music-disc">🎵</div>
+    <div class="music-info">
+      <span class="music-title">Making Love Out of Nothing At All</span>
+      <span class="music-artist">Air Supply</span>
+    </div>
+    <div class="music-controls">
+      <button id="music-meaning-btn" class="music-btn music-btn-cyan" aria-label="Why this song" title="Why this song?">🩵</button>
+      <button id="music-toggle-btn" class="music-btn" aria-label="Play or Pause" title="Play / Pause">⏸️</button>
+      <button id="music-mute-btn" class="music-btn" aria-label="Mute or Unmute" title="Mute / Unmute">🔊</button>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close viewer">✕</button>
+    <div class="lightbox-content">
+      <div class="lightbox-slideshow-wrap">
+        <div id="lightbox-slide-stack" class="lightbox-slide-stack"></div>
+        <span id="lightbox-auto-pill" class="lightbox-auto-pill">⏸ Auto Off</span>
+      </div>
+      <div class="lightbox-text">
+        <span id="lightbox-date" class="date-stamp"></span>
+        <p id="lightbox-caption"></p>
+      </div>
+      <div class="lightbox-nav-row">
+        <button type="button" id="lightbox-prev" class="lightbox-nav-btn">← Prev Slide</button>
+        <div class="lightbox-center-meta">
+          <span id="lightbox-counter" class="lightbox-counter">1 / 1</span>
+          <button type="button" id="lightbox-auto-toggle" class="lightbox-auto-btn">▶ Auto On</button>
+        </div>
+        <button type="button" id="lightbox-next" class="lightbox-nav-btn">Next Slide →</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="welcome-toast" class="welcome-toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
